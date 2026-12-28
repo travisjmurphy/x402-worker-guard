@@ -1,0 +1,47 @@
+{
+  "name": "x402-worker-guard",
+  "version": "0.1.0",
+  "description": "Zero-dependency, pure Web-Crypto Cloudflare Worker middleware for x402: fail-closed payTo guard, post-fetch settlement, Ed25519 signed receipts, CDP Facilitator JWT signer, and 100/100 discovery + CORS.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "types",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "node scripts/check.js",
+    "check": "node scripts/check.js",
+    "secret-scan": "node scripts/secret-scan.js"
+  },
+  "keywords": [
+    "x402",
+    "cloudflare-workers",
+    "workerd",
+    "web-crypto",
+    "cdp",
+    "agent-payments",
+    "ed25519",
+    "receipts",
+    "middleware"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/travisjmurphy/x402-worker-guard.git"
+  }
+}

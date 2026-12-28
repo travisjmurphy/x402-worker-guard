@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+.wrangler/
+.dev.vars
+coverage/
+.env
+.env.*
+storage/
+apify_storage/
+*.pem
+*.key
